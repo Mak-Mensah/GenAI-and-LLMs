@@ -1,0 +1,40 @@
+label	replace by
+artificial intelligence	Artificial intelligence
+AI	Artificial intelligence
+ai	Artificial intelligence
+artificial intelligence (AI)	Artificial intelligence
+artificial intellingence	Artificial intelligence
+Large language model	Large language models
+large language model	Large language models
+large language models	Large language models
+Large Language Model	Large language models
+large language models (LLMs)	Large language models
+LLM	Large language models
+LLMs	Large language models
+language model	Large language models
+generative artificial intelligence	Generative artificial intelligence
+generative AI	Generative artificial intelligence
+GenAI	Generative artificial intelligence
+Chatbot	Chatbots
+AI chatbots	Chatbots
+Artificial intelligence chatbots	Chatbots
+medical education	Medical education
+Education, medical	Medical education
+education	Education
+health education	Patient education
+patient education	Patient education
+Prompting	Prompt engineering
+prompt engineering	Prompt engineering
+Tuning	Fine-tuning
+fine-tuned large language models	Fine-tuning
+NLP	Natural language processing
+natural language processing	Natural language processing
+clinical decision support system	Clinical decision support
+decision support	Clinical decision support
+support	Clinical decision support
+Misleading information	Health misinformation
+health misinformation	Health misinformation
+GPt-5	GPT-5
+readability	Readability
+social media	Social media
+digital health	Digital health
